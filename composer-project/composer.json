@@ -1,0 +1,21 @@
+{
+    "name": "kolade/composer-project",
+    "type": "project",
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Kolade\\ComposerProject\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Kolade Bashir",
+            "email": "98664686+koladebashir@users.noreply.github.com"
+        }
+    ]
+}

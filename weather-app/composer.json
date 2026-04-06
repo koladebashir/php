@@ -1,0 +1,19 @@
+{
+    "name": "kolade/weather-app",
+    "description": "my first weather app",
+    "type": "project",
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "Kolade\\WeatherApp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Kolade Bashir",
+            "email": "98664686+koladebashir@users.noreply.github.com"
+        }
+    ]
+}
